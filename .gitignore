@@ -1,0 +1,9 @@
+*.pem
+.env
+*.csv
+.quarto/
+_site/
+.ipynb_checkpoints/
+.DS_Store
+/.quarto/
+**/*.quarto_ipynb

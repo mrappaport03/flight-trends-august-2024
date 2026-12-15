@@ -1,0 +1,24 @@
+project:
+  type: website
+  render:
+    - index.qmd
+    - about.qmd
+
+website:
+  title: "Aug '24 Flights"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - about.qmd
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    css: styles.css
+    toc: true
+
+
+
