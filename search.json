@@ -1,0 +1,93 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About Me",
+    "section": "",
+    "text": "Mark Rappaport is a student at Georgetown University, pursuing a master’s degree in Data Science and Analytics. Mark is especially interested in sports, especially, baseball, basketball, and football, as well as politics, government, elections, and public transportion."
+  },
+  {
+    "objectID": "about.html#background",
+    "href": "about.html#background",
+    "title": "About Me",
+    "section": "",
+    "text": "Mark Rappaport is a student at Georgetown University, pursuing a master’s degree in Data Science and Analytics. Mark is especially interested in sports, especially, baseball, basketball, and football, as well as politics, government, elections, and public transportion."
+  },
+  {
+    "objectID": "about.html#education",
+    "href": "about.html#education",
+    "title": "About Me",
+    "section": "Education",
+    "text": "Education\nGeorgetown University (2026–2028)\nM.S. in Data Science & Analytics\nThe George Washington University (2022–2026)\nB.S. in Data Science & Political Science, summa cum laude"
+  },
+  {
+    "objectID": "about.html#professional-experience",
+    "href": "about.html#professional-experience",
+    "title": "About Me",
+    "section": "Professional Experience",
+    "text": "Professional Experience\n\nProject Lead — USC Trojans Sports & Research Lab\nDirector of Analytics — GW Baseball\nStrategy & Analytics Intern — E15 Group"
+  },
+  {
+    "objectID": "about.html#research-interests",
+    "href": "about.html#research-interests",
+    "title": "About Me",
+    "section": "Research Interests",
+    "text": "Research Interests\n\nSports Analytics\nPolitical & Electoral Analytics\nPublic Transportation Analytics\nStatistical Modeling & Machine Learning"
+  },
+  {
+    "objectID": "about.html#academic-projects",
+    "href": "about.html#academic-projects",
+    "title": "About Me",
+    "section": "Academic Projects",
+    "text": "Academic Projects\n\nWhen Gerrymandering Backfires"
+  },
+  {
+    "objectID": "about.html#connect",
+    "href": "about.html#connect",
+    "title": "About Me",
+    "section": "Connect",
+    "text": "Connect\n\nLinkedln\nEmail: mhr71@georgetown.edu"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Flight Trends, August 2024",
+    "section": "",
+    "text": "Flight delays and cancellations present significant challenges for both airlines and passengers, disrupting travel plans and affecting operational efficiency. Delays and cancellations affect thousands of people in the United States each day in major U.S. hubs from coast to coast. Delays can be due to several factors, though weather-related delays finish first, as the most common cause.\nThis project focuses on domestic flight activity in the United States during August 2024. SQL was used for data extraction and aggregation and Python was utilized for data analysis and visualization. The project explores differences across airlines and airports while identifying broader patterns in flight operations."
+  },
+  {
+    "objectID": "index.html#introduction",
+    "href": "index.html#introduction",
+    "title": "Flight Trends, August 2024",
+    "section": "",
+    "text": "Flight delays and cancellations present significant challenges for both airlines and passengers, disrupting travel plans and affecting operational efficiency. Delays and cancellations affect thousands of people in the United States each day in major U.S. hubs from coast to coast. Delays can be due to several factors, though weather-related delays finish first, as the most common cause.\nThis project focuses on domestic flight activity in the United States during August 2024. SQL was used for data extraction and aggregation and Python was utilized for data analysis and visualization. The project explores differences across airlines and airports while identifying broader patterns in flight operations."
+  },
+  {
+    "objectID": "index.html#data-and-methodology",
+    "href": "index.html#data-and-methodology",
+    "title": "Flight Trends, August 2024",
+    "section": "Data and Methodology",
+    "text": "Data and Methodology\n\nData Source: United States Department of Transportation\nTime Period: August 1–31, 2024.\nTools: MySQL, AWS EC2, Amazon RDS, Python, and Quarto.\nScope: 619,025 flights, 15 airlines, 342 airports analyzed."
+  },
+  {
+    "objectID": "index.html#airline-departure-delays",
+    "href": "index.html#airline-departure-delays",
+    "title": "Flight Trends, August 2024",
+    "section": "Airline Departure Delays",
+    "text": "Airline Departure Delays\n\n\n\n\n\n\nFigure 1: Maximum Departure Delay by Airline, August 2024\n\n\n\nThe plot demonstrates that American Airlines has the highest maximum departure delay of all airlines, at about 2600 minutes. It is approximately 300 minutes higher than PSA Airlines, which ranks second. Southwest Airlines has the lowest maximum delay, at approximately 800 minutes. However, maximum departure delays represent extreme individual events and are not necessarily indicative of an airline’s overall reliability.\n\n\n\n\n\n\nFigure 2: Highest Airport-Level Average Departure Delay By Airline, August 2024\n\n\n\nJetBlue recorded the highest airport-level average departure delay at approximately 181 minutes, followed by American Airlines at just under 150 minutes. Alaska Airlines had the lowest maximum airport-level average, at approximately 36 minutes."
+  },
+  {
+    "objectID": "index.html#flight-cancellations",
+    "href": "index.html#flight-cancellations",
+    "title": "Flight Trends, August 2024",
+    "section": "Flight Cancellations",
+    "text": "Flight Cancellations\n\n\n\n\n\n\nFigure 3: Most Frequent Cancellation Reason Across Airports, August 2024\n\n\n\nAcross all airports in August 2024, weather was the most frequent reason for cancellation, affecting 135 airports. Carrier finished second, with about 75 airports reporting that delay. Finally, a National Air System cancellation ranked third, with about 45 airports citing it as the most frequent cause of cancellation.\n\n\n\n\n\n\nFigure 4: Distribution of Cancellations By Leading Reason, August 2024\n\n\n\nThe distribution shows clear differences among the three cancellation causes. Weather had a higher upper end. Weather-related cancellations exhibited a higher upper range than carrier-related and National Air System cancellations. However, the IQR ranges are similar, although National Air System had a higher median. Weather cancellations also had several outliers on the upper end."
+  },
+  {
+    "objectID": "index.html#flight-activity-trends",
+    "href": "index.html#flight-activity-trends",
+    "title": "Flight Trends, August 2024",
+    "section": "Flight Activity Trends",
+    "text": "Flight Activity Trends\n\n\n\n\n\n\nFigure 5: Three-Day Rolling Average of Daily Flights, August 2024\n\n\n\nThe three-day rolling average of daily flights in August 2024 gradually decreased, which could be attributed to the end of summer and fewer people going on vacation as work and school start back up. The three-day average begins at approximately 21,540 daily flights and decreases to below 19,000 before slightly increasing again as the month concludes."
+  }
+]
