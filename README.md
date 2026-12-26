@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36877142/README.md)
 # Flight Performance Analysis — August 2024
 
 **Mark Rappaport**  
