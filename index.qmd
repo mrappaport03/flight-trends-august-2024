@@ -23,26 +23,26 @@ This project focuses on domestic flight activity in the United States during Aug
 
 ## Airline Departure Delays
 
-![Maximum Departure Delay by Airline, August 2024](images/output-1.png){#fig-1 fig-align="center" width="75%"}
+![Maximum Departure Delay by Airline, August 2024](outputs/images/output-1.png){#fig-1 fig-align="center" width="75%"}
 
 The plot demonstrates that American Airlines has the highest maximum departure delay of all airlines, at about 2600 minutes. It is approximately 300 minutes higher than PSA Airlines, which ranks second. Southwest Airlines has the lowest maximum delay, at approximately 800 minutes. However, maximum departure delays represent extreme individual events and are not necessarily indicative of an airline's overall reliability.
 
-![Highest Airport-Level Average Departure Delay By Airline, August 2024](images/output-2.png){#fig-2 fig-align="center" width="75%"}
+![Highest Airport-Level Average Departure Delay By Airline, August 2024](outputs/images/output-2.png){#fig-2 fig-align="center" width="75%"}
 
 JetBlue recorded the highest airport-level average departure delay at approximately 181 minutes, followed by American Airlines at just under 150 minutes. Alaska Airlines had the lowest maximum airport-level average, at approximately 36 minutes.
 
 ## Flight Cancellations
 
-![Most Frequent Cancellation Reason Across Airports, August 2024](images/output-3.png){#fig-3 fig-align="center" width="75%"}
+![Most Frequent Cancellation Reason Across Airports, August 2024](outputs/images/output-3.png){#fig-3 fig-align="center" width="75%"}
 
 Across all airports in August 2024, weather was the most frequent reason for cancellation, affecting 135 airports. Carrier finished second, with about 75 airports reporting that delay. Finally, a National Air System cancellation ranked third, with about 45 airports citing it as the most frequent cause of cancellation.
 
-![Distribution of Cancellations By Leading Reason, August 2024](images/output-4.png){#fig-4 fig-align="center" width="75%"}
+![Distribution of Cancellations By Leading Reason, August 2024](outputs/images/output-4.png){#fig-4 fig-align="center" width="75%"}
 
 The distribution shows clear differences among the three cancellation causes. Weather had a higher upper end. Weather-related cancellations exhibited a higher upper range than carrier-related and National Air System cancellations. However, the IQR ranges are similar, although National Air System had a higher median. Weather cancellations also had several outliers on the upper end.
 
 ## Flight Activity Trends
 
-![Three-Day Rolling Average of Daily Flights, August 2024](images/output-5.png){#fig-5 fig-align="center" width="75%"}
+![Three-Day Rolling Average of Daily Flights, August 2024](outputs/images/output-5.png){#fig-5 fig-align="center" width="75%"}
 
 The three-day rolling average of daily flights in August 2024 gradually decreased, which could be attributed to the end of summer and fewer people going on vacation as work and school start back up. The three-day average begins at approximately 21,540 daily flights and decreases to below 19,000 before slightly increasing again as the month concludes.
